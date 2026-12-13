@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef } from "react";
+import CtaSuitUp from "./CtaSuitUp";
 import { motion, useInView } from "framer-motion";
 import MagneticButton from "./MagneticButton";
 import StrokeText from "./StrokeText";
@@ -85,11 +86,24 @@ export default function CTA() {
           {tx.sub}
         </motion.p>
 
+        {/* Half-body character above the buttons; hover or tap to suit up */}
+        <motion.div
+          initial={{ opacity: 0, y: 60 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.9, delay: 0.25, ease: [0.33, 1, 0.68, 1] }}
+          className="relative mx-auto mt-12 md:mt-16 w-[200px] md:w-[260px] aspect-[380/500] [mask-image:linear-gradient(to_bottom,black_80%,transparent)]"
+        >
+          <CtaSuitUp
+            label={lang === "EN" ? "Suit up" : "Ganti kostum"}
+            alt={lang === "EN" ? "Illustration of Riski" : "Ilustrasi Riski"}
+          />
+        </motion.div>
+
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 0.3, ease: [0.33, 1, 0.68, 1] }}
-          className="mt-12 flex flex-col sm:flex-row items-center justify-center gap-4"
+          className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4"
         >
           <MagneticButton
             className="px-8 py-4 bg-white text-black rounded-full text-sm font-medium tracking-wide hover:bg-white/90 transition-colors flex items-center gap-2"
