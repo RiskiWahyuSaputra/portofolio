@@ -6,9 +6,9 @@ import "./globals.css";
 
 const siteUrl = "https://portofolio-eosin-alpha.vercel.app";
 const siteTitle =
-  "Riski Wahyu Saputra | IT Developer Portfolio";
+  "Riski Wahyu Saputra | Software Engineer Portfolio";
 const siteDescription =
-  "Portfolio Riski Wahyu Saputra, IT Developer di PT Bandung Eco Sinergi Teknologi yang membangun serta memelihara aplikasi web enterprise berbasis Laravel, React, Next.js, dan penanganan helpdesk.";
+  "Portfolio Riski Wahyu Saputra, Software Engineer di CV Joint Effect Transform (Joftra) yang membangun serta memelihara aplikasi web enterprise berbasis Laravel, React, dan Next.js.";
 const ogImage = "/images/og-image.png";
 
 const outfit = Outfit({
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
         url: ogImage,
         width: 1906,
         height: 910,
-        alt: "Riski Wahyu Saputra IT Developer/Fullstack Web Developer Portfolio",
+        alt: "Riski Wahyu Saputra Software Engineer/Fullstack Web Developer Portfolio",
       },
     ],
     locale: "id_ID",

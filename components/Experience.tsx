@@ -24,25 +24,39 @@ interface TimelineEntry {
 const entries: TimelineEntry[] = [
   {
     kind: "work",
-    period: { EN: "Aug 2026 — Present", ID: "Agu 2026 — Sekarang" },
+    period: { EN: "Dec 2026 — Present", ID: "Des 2026 — Sekarang" },
+    role: { EN: "Software Engineer", ID: "Software Engineer" },
+    org: "CV Joint Effect Transform",
+    orgNote: "Joftra",
+    type: { EN: "Contract", ID: "Kontrak" },
+    location: { EN: "Bandung, West Java · Hybrid", ID: "Bandung, Jawa Barat · Hybrid" },
+    description: {
+      EN: "Software Engineer at CV Joint Effect Transform (Joftra) on a hybrid arrangement. Currently placed as a vendor for BEST Corporation Syariah, continuing the development and maintenance of the client's internal web applications, including the CSO, secretariat, finance, and archive systems. Will also take on other software development projects from Joftra.",
+      ID: "Software Engineer di CV Joint Effect Transform (Joftra) dengan skema kerja hybrid. Saat ini ditempatkan sebagai vendor untuk BEST Corporation Syariah, melanjutkan pengembangan dan pemeliharaan aplikasi web internal perusahaan klien, antara lain sistem CSO, sekretariat, keuangan, dan arsip. Ke depan juga akan menangani proyek pengembangan software lain dari Joftra.",
+    },
+    skills: ["IT Developer", "Laravel", "PHP", "React", "Next.js", "MySQL"],
+    current: true,
+  },
+  {
+    kind: "work",
+    period: { EN: "Aug 2026 — Nov 2026", ID: "Agu 2026 — Nov 2026" },
     role: {
       EN: "Information Technology Developer",
       ID: "Information Technology Developer",
     },
     org: "BEST Corporation Syariah",
     orgNote: "PT Bandung Eco Sinergi Teknologi",
-    type: { EN: "Full-time", ID: "Penuh waktu" },
+    type: { EN: "Contract", ID: "Kontrak" },
     location: { EN: "Bandung, West Java · On-site", ID: "Bandung, Jawa Barat · On-site" },
     description: {
       EN: "Building internal web applications and maintaining systems based on incoming helpdesk tickets, keeping every digital service and operational workflow running optimally and reliably.",
       ID: "Membangun aplikasi web internal sekaligus melakukan pemeliharaan (maintenance) sistem berdasarkan tiket helpdesk yang masuk, memastikan setiap layanan digital dan alur kerja operasional perusahaan berjalan optimal dan andal.",
     },
     skills: ["IT Development", "Front-End Design", "Laravel", "React"],
-    current: true,
   },
   {
     kind: "work",
-    period: { EN: "Feb 2026 — Jul 2026", ID: "Feb 2026 — Jul 2026" },
+    period: { EN: "Feb 2026 — May 2026", ID: "Feb 2026 — Mei 2026" },
     role: {
       EN: "Information Technology Developer",
       ID: "Information Technology Developer",
@@ -52,10 +66,23 @@ const entries: TimelineEntry[] = [
     type: { EN: "Apprenticeship", ID: "Magang" },
     location: { EN: "Bandung, West Java · On-site", ID: "Bandung, Jawa Barat · On-site" },
     description: {
-      EN: "Joined the IT team as an apprentice, contributing to internal web application development and day-to-day system maintenance before moving into a full-time role.",
-      ID: "Bergabung dengan tim IT sebagai peserta magang, berkontribusi dalam pengembangan aplikasi web internal dan pemeliharaan sistem sehari-hari sebelum diangkat menjadi karyawan penuh waktu.",
+      EN: "Joined the IT team as an apprentice, contributing to internal web application development and day-to-day system maintenance before moving into a contract role.",
+      ID: "Bergabung dengan tim IT sebagai peserta magang, berkontribusi dalam pengembangan aplikasi web internal dan pemeliharaan sistem sehari-hari sebelum berlanjut ke posisi kontrak.",
     },
     skills: ["Web Development", "JavaScript", "PHP", "MySQL"],
+  },
+  {
+    kind: "work",
+    period: { EN: "Feb 2022 — May 2022", ID: "Feb 2022 — Mei 2022" },
+    role: { EN: "Junior Web Developer", ID: "Junior Web Developer" },
+    org: "Telecom Energie Indonesia",
+    type: { EN: "Internship", ID: "Magang" },
+    location: { EN: "Bandar Lampung, Lampung · On-site", ID: "Bandar Lampung, Lampung · On-site" },
+    description: {
+      EN: "Internship as a junior web developer, helping build and maintain the company's web pages using JavaScript and PHP.",
+      ID: "Magang sebagai junior web developer, membantu membangun dan memelihara halaman web perusahaan menggunakan JavaScript dan PHP.",
+    },
+    skills: ["JavaScript", "PHP"],
   },
   {
     kind: "education",

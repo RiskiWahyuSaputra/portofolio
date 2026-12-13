@@ -704,7 +704,7 @@ export default function Projects() {
       keyFeatures: "Key Features",
       showAll: "View All Projects",
       showLess: "Show Less",
-      workBadge: "Maintained & Operated at BEST CORP",
+      workBadge: "Built & Maintained for BEST CORP",
     },
     ID: {
       section: "06 / Proyek",
@@ -718,7 +718,7 @@ export default function Projects() {
       keyFeatures: "Fitur Utama",
       showAll: "Lihat Semua Proyek",
       showLess: "Tampilkan Lebih Sedikit",
-      workBadge: "Dikelola & Dipelihara di BEST CORP",
+      workBadge: "Dibangun & Dipelihara untuk BEST CORP",
     },
   };
   const lx = labels[lang];

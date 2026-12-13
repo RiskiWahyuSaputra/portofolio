@@ -46,17 +46,17 @@ const storyTexts: StoryText[] = [
     position: "center",
     title: { EN: "Hi, I'm Riski Wahyu Saputra", ID: "Halo, Saya Riski Wahyu Saputra" },
     subtitle: {
-      EN: "IT Developer",
-      ID: "IT Developer",
+      EN: "Software Engineer",
+      ID: "Software Engineer",
     },
   },
   {
     progress: [0.18, 0.32],
     position: "center",
-    title: { EN: "IT Developer", ID: "IT Developer" },
+    title: { EN: "Software Engineer", ID: "Software Engineer" },
     subtitle: {
-      EN: "PT Bandung Eco Sinergi Teknologi",
-      ID: "PT Bandung Eco Sinergi Teknologi",
+      EN: "CV Joint Effect Transform (Joftra)",
+      ID: "CV Joint Effect Transform (Joftra)",
     },
   },
   {

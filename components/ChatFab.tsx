@@ -44,20 +44,20 @@ export default function ChatFab() {
   const { lang } = useLang();
 
   const welcomeMessage = lang === "EN"
-    ? "Hi! I'm QBot 🤖, Riski's AI portfolio assistant. I'm here to share details about Riski — his work as an IT Developer at PT Bandung Eco Sinergi Teknologi, his projects, skills, and contact info. What would you like to know?"
-    : "Halo! Saya QBot 🤖, asisten AI portofolio Riski. Saya siap berbagi informasi seputar Riski — pekerjaannya sebagai IT Developer di PT Bandung Eco Sinergi Teknologi, proyek, keahlian, dan kontaknya. Ada yang ingin kamu tanyakan?";
+    ? "Hi! I'm QBot 🤖, Riski's AI portfolio assistant. I'm here to share details about Riski — his work as a Software Engineer at CV Joint Effect Transform (Joftra), his projects, skills, and contact info. What would you like to know?"
+    : "Halo! Saya QBot 🤖, asisten AI portofolio Riski. Saya siap berbagi informasi seputar Riski — pekerjaannya sebagai Software Engineer di CV Joint Effect Transform (Joftra), proyek, keahlian, dan kontaknya. Ada yang ingin kamu tanyakan?";
 
   const suggestionChips = lang === "EN"
     ? [
         { label: "📄 Download CV / Resume", query: "Can I download Riski's CV / resume?" },
-        { label: "🏢 Experience at BEST CORP", query: "What is Riski's experience and role at PT Bandung Eco Sinergi Teknologi?" },
+        { label: "🏢 Work Experience", query: "What is Riski's current role and work experience?" },
         { label: "💻 Remote / WFH / WFO?", query: "Is Riski open for Remote, WFH, or WFO work arrangements?" },
         { label: "🚀 Services & Freelance", query: "What services can Riski build, and is he open for freelance projects?" },
         { label: "💬 Contact via WhatsApp", query: "How can I contact Riski on WhatsApp?" },
       ]
     : [
         { label: "📄 Unduh CV / Resume", query: "Boleh lihat dan download CV / resume Riski?" },
-        { label: "🏢 Pengalaman di BEST CORP", query: "Apa saja pengalaman dan tanggung jawab Riski di PT Bandung Eco Sinergi Teknologi?" },
+        { label: "🏢 Pengalaman Kerja", query: "Apa posisi Riski saat ini dan bagaimana pengalaman kerjanya?" },
         { label: "💻 Kerja Remote / WFH / WFO?", query: "Apakah Riski bisa bekerja secara Remote, WFH, atau WFO?" },
         { label: "🚀 Jasa Web & Freelance", query: "Layanan web apa saja yang bisa Riski buat, dan apakah terbuka untuk freelance?" },
         { label: "💬 Hubungi via WhatsApp", query: "Bagaimana cara menghubungi Riski lewat WhatsApp?" },

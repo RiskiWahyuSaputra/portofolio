@@ -14,18 +14,18 @@ const t = {
   EN: {
     label: "01 / About",
     heading: "Who I Am",
-    bio: "Riski Wahyu Saputra is an IT Developer at PT Bandung Eco Sinergi Teknologi. He handles web development and application maintenance based on incoming IT helpdesk tickets, ensuring internal enterprise systems, operational tools, and business workflows run reliably and efficiently.",
+    bio: "Riski Wahyu Saputra is a Software Engineer at CV Joint Effect Transform (Joftra). Placed as a vendor for BEST Corporation Syariah, he develops and maintains the client's internal web applications, including the CSO, secretariat, finance, and archive systems, keeping enterprise workflows running reliably and efficiently.",
   },
   ID: {
     label: "01 / Tentang",
     heading: "Tentang Saya",
-    bio: "Riski Wahyu Saputra adalah seorang IT Developer di PT Bandung Eco Sinergi Teknologi. Bertanggung jawab dalam membangun aplikasi web internal sekaligus melakukan pemeliharaan (maintenance) sistem berdasarkan tiket helpdesk yang masuk, memastikan setiap layanan digital dan alur kerja operasional perusahaan berjalan optimal dan andal.",
+    bio: "Riski Wahyu Saputra adalah seorang Software Engineer di CV Joint Effect Transform (Joftra). Saat ini ditempatkan sebagai vendor untuk BEST Corporation Syariah, melanjutkan pengembangan dan pemeliharaan aplikasi web internal perusahaan klien, antara lain sistem CSO, sekretariat, keuangan, dan arsip, agar alur kerja operasional berjalan optimal dan andal.",
   },
 };
 
 // Kata kunci di bio yang ditampilkan lebih terang
 const HIGHLIGHT_WORDS = new Set([
-  "IT", "Developer", "PT", "Bandung", "Eco", "Sinergi", "Teknologi",
+  "Software", "Engineer", "CV", "Joint", "Effect", "Transform", "(Joftra).",
 ]);
 
 export default function About() {
@@ -240,8 +240,8 @@ export default function About() {
                 className="mt-12 flex max-w-2xl flex-wrap gap-3"
               >
                 {[
-                  "PT Bandung Eco Sinergi Teknologi",
-                  "IT Developer",
+                  "CV Joint Effect Transform",
+                  "Software Engineer",
                   "Politeknik Negeri Lampung",
                 ].map((tag, i) => (
                   <motion.span
