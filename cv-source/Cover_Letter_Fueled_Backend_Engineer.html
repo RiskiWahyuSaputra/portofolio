@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Cover Letter Riski Wahyu Saputra</title>
+<!-- Re-export with:
+     chromium --headless --no-pdf-header-footer --print-to-pdf="cv-source/Cover Letter Fueled - Backend Engineer.pdf" cv-source/Cover_Letter_Fueled_Backend_Engineer.html -->
+<style>
+  @page { size: A4; margin: 14mm 18mm; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: "Times New Roman", "Liberation Serif", "Tinos", Times, serif;
+    font-size: 10.5pt;
+    line-height: 1.34;
+    color: #000;
+  }
+  a { color: inherit; text-decoration: none; }
+  h1 { margin: 0; text-align: center; font-size: 19pt; letter-spacing: 0.5px; }
+  .contact { text-align: center; font-size: 9.5pt; margin-top: 3px; padding-bottom: 8px; border-bottom: 1px solid #000; }
+  .date { margin: 12px 0 9px; }
+  .to { margin-bottom: 9px; }
+  .subject { font-weight: bold; margin-bottom: 9px; }
+  p { margin: 0 0 7px; text-align: justify; }
+  ul { margin: 0 0 9px; padding-left: 18px; }
+  li { margin: 0 0 4px; text-align: justify; }
+  .sign { margin-top: 10px; }
+  .sign b { display: block; margin-top: 4px; }
+</style>
+</head>
+<body>
+  <h1>RISKI WAHYU SAPUTRA</h1>
+  <div class="contact">
+    Bandung, Jawa Barat, Indonesia | <a href="https://wa.me/6285789910963">+62 857-8991-0963</a> | <a href="mailto:kiik37734@gmail.com">kiik37734@gmail.com</a><br>
+    <a href="https://www.linkedin.com/in/riski-wahyu-saputra-6a9078294/">linkedin.com/in/riski-wahyu-saputra-6a9078294</a> | <a href="https://github.com/RiskiWahyuSaputra">github.com/RiskiWahyuSaputra</a> | <a href="https://portofolio-eosin-alpha.vercel.app">portofolio-eosin-alpha.vercel.app</a>
+  </div>
+
+  <div class="date">November 21, 2026</div>
+
+  <div class="to">
+    Hiring Team<br>
+    Fueled
+  </div>
+
+  <div class="subject">Re: Application for Backend Engineer</div>
+
+  <p>Dear Hiring Team,</p>
+
+  <p>
+    I am Riski Wahyu Saputra, an IT Developer at BEST Corporation Syariah (PT Bandung Eco Sinergi Teknologi)
+    in Bandung, Indonesia, and I am applying for the Backend Engineer role at Fueled. For the past ten months
+    I have built and maintained internal production systems used daily by operations, warehouse, and customer
+    service staff. I joined as an apprentice in February 2026 and was hired full-time in August 2026.
+  </p>
+
+  <p>Backend work that reflects how I build:</p>
+  <ul>
+    <li>
+      <b>Ownership of a production system.</b> I am the primary technical owner of BEST CSO, a Laravel and MySQL
+      customer service platform, and I wrote most of its codebase. I handle its database design, business logic,
+      integrations, automated feature tests, and releases through pull requests.
+    </li>
+    <li>
+      <b>Service integration with safe rollouts.</b> I recently built a two-stage stock validation flow between
+      BEST CSO and our warehouse system. Each exchange is checked first against an external ADM stock API and
+      then against physical warehouse stock. If the external system is unreachable, the request is rejected with
+      a clear message, because approving stock that does not exist would cost the business more than a short
+      delay. I added the new API field as optional, so the two services could be deployed independently and in
+      any order.
+    </li>
+    <li>
+      <b>Quality and security habits.</b> Every change ships with feature tests that run against an isolated
+      test database. Before opening a pull request, I compare the results to a baseline to confirm there are no
+      regressions. Services communicate through token-protected APIs, and secrets stay in environment
+      configuration, never in code.
+    </li>
+    <li>
+      <b>TypeScript and PostgreSQL.</b> I built a complete POS and inventory app with Next.js, Supabase
+      (PostgreSQL), and Midtrans QRIS payments. All sales and stock changes go through database functions with
+      row-level security, which keeps the data consistent and keeps business logic out of the browser.
+    </li>
+  </ul>
+
+  <p>
+    I use Claude Code daily as a pair programmer that I direct and review. It speeds up codebase exploration
+    and test writing, while I stay responsible for architecture, business rules, and final review.
+  </p>
+
+  <p>
+    My deepest experience is in Laravel and MySQL. I have under a year of hands-on TypeScript, Node.js, and
+    PostgreSQL, and I have not yet worked with GraphQL, GCP, or Terraform in production. These are the areas I
+    am most eager to grow in, and I learn quickly by building. In 2026 alone I completed training including
+    Full Stack Developer (Digital Talent Academy), AWS Cloud and Gen AI fundamentals (Dicoding), and Agents and
+    Workflows (OpenAI Academy).
+  </p>
+
+  <p>
+    I am comfortable working remotely with clear, regular written communication across time zones. My code is
+    available on GitHub, and my CV is attached. Thank you for your time and consideration. I would welcome the
+    chance to discuss how I can contribute to Fueled's backend team.
+  </p>
+
+  <div class="sign">
+    Sincerely,
+    <b>Riski Wahyu Saputra</b>
+  </div>
+</body>
+</html>
