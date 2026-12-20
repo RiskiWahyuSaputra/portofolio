@@ -6,6 +6,8 @@ import { motion, useInView, AnimatePresence } from "framer-motion";
 import { ArrowUpRight, X } from "lucide-react";
 import { useLang } from "./LangContext";
 
+type Tab = "work" | "client" | "personal";
+
 type Project = {
   number: string;
   title: string;
@@ -225,43 +227,6 @@ const projects: Project[] = [
   },
   {
     number: "08",
-    title: "Anemia Care — Informasi Kesehatan untuk Ibu Hamil",
-    image: "/projects/project-10.png",
-    demoUrl: "#",
-    description: {
-      EN: "An educational site that provides a complete explanation about anemia in pregnant women, from causes, symptoms, complications, prevention, to ways to overcome it for the health of the mother and fetus.",
-      ID: "Situs edukasi yang memberikan penjelasan lengkap tentang anemia pada ibu hamil, mulai dari penyebab, gejala, komplikasi, pencegahan, hingga cara mengatasinya demi kesehatan ibu dan janin.",
-    },
-    tech: ["HTML", "CSS", "Bootstrap", "Font Awesome", "PHP", "MySQL"],
-    features: [
-      {
-        EN: "Homepage with a hero section and a summary of anemia information",
-        ID: "Halaman beranda dengan hero section dan ringkasan informasi anemia",
-      },
-      {
-        EN: "Responsive navigation for quick access to main topics",
-        ID: "Navigasi responsif untuk akses cepat ke topik utama",
-      },
-      {
-        EN: "Structured educational content: causes, symptoms, complications, prevention, and ways to overcome",
-        ID: "Konten edukasi terstruktur: penyebab, tanda & gejala, komplikasi, pencegahan, dan cara mengatasi",
-      },
-      {
-        EN: "Interactive navigation cards for easy exploration of topics",
-        ID: "Kartu navigasi interaktif untuk memudahkan pengguna menjelajah topik",
-      },
-      {
-        EN: "Important information section with health explanations and quick facts",
-        ID: "Seksi informasi penting dengan penjelasan kesehatan dan fakta singkat",
-      },
-      {
-        EN: "Mobile-friendly design with modern layout and clean visuals",
-        ID: "Desain mobile-friendly dengan layout modern dan visual bersih",
-      },
-    ],
-  },
-  {
-    number: "09",
     title: "Interactive Landing Page Home",
     image: "/projects/project-11.png",
     demoUrl: "https://landingpage-home.vercel.app/",
@@ -308,7 +273,7 @@ const projects: Project[] = [
     ],
   },
   {
-    number: "10",
+    number: "09",
     title: "Customer Support Chat System",
     image: "/images/chat.png",
     demoUrl: "#",
@@ -334,25 +299,7 @@ const projects: Project[] = [
     ],
   },
   {
-    number: "11",
-    title: "School Management System",
-    image: "/projects/project-02.png",
-    demoUrl: "#",
-    description: {
-      EN: "Comprehensive school management solution handling student enrollment, attendance tracking, academic records, and a dedicated parent portal.",
-      ID: "Solusi manajemen sekolah komprehensif yang menangani pendaftaran siswa, pelacakan kehadiran, catatan akademik, dan portal orang tua khusus.",
-    },
-    tech: ["CodeIgniter", "PHP", "MySQL", "Bootstrap"],
-    features: [
-      { EN: "Student system", ID: "Sistem siswa" },
-      { EN: "Attendance", ID: "Kehadiran" },
-      { EN: "Academic records", ID: "Catatan akademik" },
-      { EN: "Parent portal", ID: "Portal orang tua" },
-    ],
-  },
-
-  {
-    number: "12",
+    number: "10",
     title: "Undangan Digital",
     image: "/projects/project-13.png",
     demoUrl: "https://undangan-pernikahan-orx5.vercel.app/",
@@ -409,7 +356,7 @@ const projects: Project[] = [
     ],
   },
   {
-    number: "13",
+    number: "11",
     title: "Qbox - Photobox Pixel",
     image: "/projects/project-12.png",
     demoUrl: "https://photobox-lime.vercel.app/",
@@ -443,6 +390,160 @@ const projects: Project[] = [
   },
 ];
 
+// Proyek freelance: dibuat atas pesanan klien yang membayar.
+const clientProjects: Project[] = [
+  {
+    number: "C01",
+    title: "AgroSawit — Brand Website & Warehouse Monitoring Dashboard",
+    image: "/projects/client-agrosawit.png",
+    demoUrl: "#",
+    description: {
+      EN: "Brand website for AGROSAWIT NPK 12-6-32 water-soluble fertilizer, paired with an internal dashboard that monitors stock, sales, deposits, and targets across six fertilizer warehouses. Each role (head office, auditor/finance, warehouse manager) sees only what it needs.",
+      ID: "Website branding pupuk larut air AGROSAWIT NPK 12-6-32, dilengkapi dashboard internal untuk memantau stok, penjualan, setoran, dan target di enam gudang pupuk. Setiap peran (manajemen pusat, auditor/finance, pengelola gudang) hanya melihat yang ia butuhkan.",
+    },
+    tech: [
+      "Next.js 16",
+      "React 19",
+      "TypeScript",
+      "Tailwind CSS 4",
+      "Prisma",
+      "MySQL / MariaDB",
+      "Zod",
+      "Recharts",
+    ],
+    features: [
+      {
+        EN: "Editorial landing page with product specs, dosage guide, partnership form, and FAQ",
+        ID: "Landing page editorial dengan spesifikasi produk, panduan dosis, form kemitraan, dan FAQ",
+      },
+      {
+        EN: "Stock & batch tracking with full movement log per warehouse",
+        ID: "Pelacakan stok & batch dengan log mutasi lengkap per gudang",
+      },
+      {
+        EN: "Stock opname, deposits with transfer proof, and verification",
+        ID: "Stock opname, setoran dengan bukti transfer, dan verifikasi",
+      },
+      {
+        EN: "Monthly targets, tiered penalties, and warehouse KPI ranking",
+        ID: "Target bulanan, penalti berjenjang, dan peringkat KPI gudang",
+      },
+      {
+        EN: "Role-based access with JWT session in httpOnly cookie",
+        ID: "Hak akses berbasis peran dengan sesi JWT di cookie httpOnly",
+      },
+      {
+        EN: "CSV export that follows the active filters, light/dark theme",
+        ID: "Ekspor CSV sesuai filter aktif, tema terang/gelap",
+      },
+    ],
+  },
+  {
+    number: "C02",
+    title: "DPO Finance — Invoice, Receipt & Expense Management",
+    image: "/projects/client-dpo-finance.png",
+    demoUrl: "#",
+    description: {
+      EN: "Finance app for creating invoices and receipts in the company's official format, with automatic numbering and print / save to PDF straight from the browser. Purchase receipts are photographed and read by AI, then go straight into the monthly expense recap.",
+      ID: "Aplikasi keuangan untuk membuat invoice dan kuitansi dengan format resmi perusahaan, nomor otomatis, serta cetak / simpan PDF langsung dari browser. Foto struk pembelian dibaca AI lalu langsung masuk ke rekap pengeluaran bulanan.",
+    },
+    tech: [
+      "React 19",
+      "Vite",
+      "TypeScript",
+      "Express 5",
+      "MySQL / MariaDB",
+      "Zod",
+      "PDFKit",
+      "Groq AI",
+    ],
+    features: [
+      {
+        EN: "Invoices & receipts with automatic numbering (001/F/INV/XII/2026)",
+        ID: "Invoice & kuitansi dengan nomor otomatis (001/F/INV/XII/2026)",
+      },
+      {
+        EN: "Print on company letterhead, signature, and stamp",
+        ID: "Cetak dengan kop surat, tanda tangan, dan stempel perusahaan",
+      },
+      {
+        EN: "Receipt photo scanning with AI vision, flagged for review",
+        ID: "Scan foto struk dengan AI vision, ditandai \"Perlu dicek\"",
+      },
+      {
+        EN: "Yearly dashboard: billed, paid, outstanding, and cash received",
+        ID: "Dashboard tahunan: total tagihan, dibayar, sisa, dan uang diterima",
+      },
+      {
+        EN: "Custom roles with per-menu permissions",
+        ID: "Peran kustom dengan izin per menu",
+      },
+      {
+        EN: "Activity history, 30-day trash, and database backup",
+        ID: "Riwayat aktivitas, tempat sampah 30 hari, dan backup database",
+      },
+      {
+        EN: "Excel and PDF export per month or per year",
+        ID: "Ekspor Excel dan PDF per bulan atau per tahun",
+      },
+    ],
+  },
+  {
+    number: "C03",
+    title: "Anemia Care — Informasi Kesehatan untuk Ibu Hamil",
+    image: "/projects/project-10.png",
+    demoUrl: "#",
+    description: {
+      EN: "An educational site that provides a complete explanation about anemia in pregnant women, from causes, symptoms, complications, prevention, to ways to overcome it for the health of the mother and fetus.",
+      ID: "Situs edukasi yang memberikan penjelasan lengkap tentang anemia pada ibu hamil, mulai dari penyebab, gejala, komplikasi, pencegahan, hingga cara mengatasinya demi kesehatan ibu dan janin.",
+    },
+    tech: ["HTML", "CSS", "Bootstrap", "Font Awesome", "PHP", "MySQL"],
+    features: [
+      {
+        EN: "Homepage with a hero section and a summary of anemia information",
+        ID: "Halaman beranda dengan hero section dan ringkasan informasi anemia",
+      },
+      {
+        EN: "Responsive navigation for quick access to main topics",
+        ID: "Navigasi responsif untuk akses cepat ke topik utama",
+      },
+      {
+        EN: "Structured educational content: causes, symptoms, complications, prevention, and ways to overcome",
+        ID: "Konten edukasi terstruktur: penyebab, tanda & gejala, komplikasi, pencegahan, dan cara mengatasi",
+      },
+      {
+        EN: "Interactive navigation cards for easy exploration of topics",
+        ID: "Kartu navigasi interaktif untuk memudahkan pengguna menjelajah topik",
+      },
+      {
+        EN: "Important information section with health explanations and quick facts",
+        ID: "Seksi informasi penting dengan penjelasan kesehatan dan fakta singkat",
+      },
+      {
+        EN: "Mobile-friendly design with modern layout and clean visuals",
+        ID: "Desain mobile-friendly dengan layout modern dan visual bersih",
+      },
+    ],
+  },
+  {
+    number: "C04",
+    title: "School Management System (SDN 21 Tulang Bawang Udik)",
+    image: "/projects/project-02.png",
+    demoUrl: "#",
+    description: {
+      EN: "Comprehensive school management solution handling student enrollment, attendance tracking, academic records, and a dedicated parent portal.",
+      ID: "Solusi manajemen sekolah komprehensif yang menangani pendaftaran siswa, pelacakan kehadiran, catatan akademik, dan portal orang tua khusus.",
+    },
+    tech: ["CodeIgniter", "PHP", "MySQL", "Bootstrap"],
+    features: [
+      { EN: "Student system", ID: "Sistem siswa" },
+      { EN: "Attendance", ID: "Kehadiran" },
+      { EN: "Academic records", ID: "Catatan akademik" },
+      { EN: "Parent portal", ID: "Portal orang tua" },
+    ],
+  },
+
+];
 
 const workProjects: Project[] = [
   {
@@ -685,7 +786,7 @@ const MOBILE_INITIAL_COUNT = 3;
 export default function Projects() {
   const ref = useRef<HTMLElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-10% 0px" });
-  const [activeTab, setActiveTab] = useState<"personal" | "work">("work");
+  const [activeTab, setActiveTab] = useState<Tab>("work");
   const [selected, setSelected] = useState<Project | null>(null);
   const [page, setPage] = useState(0);
   const [showAllMobile, setShowAllMobile] = useState(false);
@@ -698,6 +799,9 @@ export default function Projects() {
       headingWork: "Professional Work",
       tabPersonal: "Personal Projects",
       tabWork: "Work & Maintained Systems",
+      headingClient: "Freelance Work",
+      tabClient: "Client Projects",
+      clientBadge: "Client",
       viewDetails: "View Details",
       demo: "Demo",
       techStack: "Tech Stack",
@@ -712,6 +816,9 @@ export default function Projects() {
       headingWork: "Karya Profesional",
       tabPersonal: "Proyek Personal",
       tabWork: "Sistem Kerja & Pemeliharaan",
+      headingClient: "Proyek Freelance",
+      tabClient: "Proyek Klien",
+      clientBadge: "Klien",
       viewDetails: "Lihat Detail",
       demo: "Demo",
       techStack: "Teknologi",
@@ -723,14 +830,19 @@ export default function Projects() {
   };
   const lx = labels[lang];
 
-  const currentList = activeTab === "personal" ? projects : workProjects;
+  const lists: Record<Tab, Project[]> = {
+    work: workProjects,
+    client: clientProjects,
+    personal: projects,
+  };
+  const currentList = lists[activeTab];
   const totalPages = Math.ceil(currentList.length / PER_PAGE);
   const paginated = currentList.slice(page * PER_PAGE, page * PER_PAGE + PER_PAGE);
   const mobileProjects = showAllMobile
     ? currentList
     : currentList.slice(0, MOBILE_INITIAL_COUNT);
 
-  const handleTabChange = (tab: "personal" | "work") => {
+  const handleTabChange = (tab: Tab) => {
     setActiveTab(tab);
     setPage(0);
     setShowAllMobile(false);
@@ -760,15 +872,19 @@ export default function Projects() {
               transition={{ duration: 0.4, ease: [0.33, 1, 0.68, 1] }}
               className="mt-4 text-3xl md:text-5xl font-semibold text-white"
             >
-              {activeTab === "work" ? lx.headingWork : lx.heading}
+              {activeTab === "work"
+                ? lx.headingWork
+                : activeTab === "client"
+                  ? lx.headingClient
+                  : lx.heading}
             </motion.h2>
           </div>
 
           {/* Tab Filter Switcher */}
-          <div className="inline-flex p-1 rounded-full border border-white/10 bg-white/[0.03] backdrop-blur-sm self-start md:self-auto">
+          <div className="flex flex-wrap gap-1 p-1 rounded-2xl sm:inline-flex sm:flex-nowrap sm:rounded-full border border-white/10 bg-white/[0.03] backdrop-blur-sm self-start md:self-auto">
             <button
               onClick={() => handleTabChange("work")}
-              className={`relative px-5 py-2.5 rounded-full text-xs md:text-sm font-mono transition-all duration-300 ${
+              className={`relative whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-full text-xs md:text-sm font-mono transition-all duration-300 ${
                 activeTab === "work"
                   ? "text-white font-medium shadow-sm"
                   : "text-white/40 hover:text-white/80"
@@ -787,8 +903,25 @@ export default function Projects() {
               </span>
             </button>
             <button
+              onClick={() => handleTabChange("client")}
+              className={`relative whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-full text-xs md:text-sm font-mono transition-all duration-300 ${
+                activeTab === "client"
+                  ? "text-white font-medium shadow-sm"
+                  : "text-white/40 hover:text-white/80"
+              }`}
+            >
+              {activeTab === "client" && (
+                <motion.div
+                  layoutId="activeTabBadge"
+                  className="absolute inset-0 rounded-full bg-white/10 border border-white/15"
+                  transition={{ type: "spring", stiffness: 350, damping: 30 }}
+                />
+              )}
+              <span className="relative z-10">{lx.tabClient}</span>
+            </button>
+            <button
               onClick={() => handleTabChange("personal")}
-              className={`relative px-5 py-2.5 rounded-full text-xs md:text-sm font-mono transition-all duration-300 ${
+              className={`relative whitespace-nowrap px-4 sm:px-5 py-2.5 rounded-full text-xs md:text-sm font-mono transition-all duration-300 ${
                 activeTab === "personal"
                   ? "text-white font-medium shadow-sm"
                   : "text-white/40 hover:text-white/80"
@@ -844,6 +977,12 @@ export default function Projects() {
                           Enterprise
                         </span>
                       )}
+                      {activeTab === "client" && (
+                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-mono bg-amber-500/10 text-amber-300 border border-amber-500/20">
+                          <span className="w-1.5 h-1.5 rounded-full bg-amber-300" />
+                          {lx.clientBadge}
+                        </span>
+                      )}
                     </div>
                     <h3 className="mt-1 line-clamp-2 text-base font-semibold leading-6 text-white">
                       {project.title}
@@ -879,7 +1018,7 @@ export default function Projects() {
           ))}
         </div>
 
-        {projects.length > MOBILE_INITIAL_COUNT && (
+        {currentList.length > MOBILE_INITIAL_COUNT && (
           <div className="mt-8 flex justify-center sm:hidden">
             <button
               type="button"
@@ -935,6 +1074,12 @@ export default function Projects() {
                         <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-mono bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">
                           <span className="w-1.5 h-1.5 rounded-full bg-emerald-400" />
                           Enterprise
+                        </span>
+                      )}
+                      {activeTab === "client" && (
+                        <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-mono bg-amber-500/10 text-amber-300 border border-amber-500/20">
+                          <span className="w-1.5 h-1.5 rounded-full bg-amber-300" />
+                          {lx.clientBadge}
                         </span>
                       )}
                     </div>
